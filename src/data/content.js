@@ -26,6 +26,46 @@ export const LINKS = {
 export const PROJECTS = [
   {
     unit: 'MODULE 01',
+    title: 'Thermal Watch — Industrial Fire Detection Console',
+    status: 'LIVE',
+    description:
+      'Operations console for Smart India Hackathon 2026 problem SIH26162 (NTRO): AI-based detection and classification of industrial fires and persistent thermal sources from NASA FIRMS, OSM and satellite data. Severity-ranked triage queue, FRP heat fields, novelty radar, 24h risk grid and event replay — with satellite observations and model inferences strictly separated. Dedicated touch shell on mobile.',
+    tags: ['React + TypeScript', 'MapLibre GL', 'Geospatial', 'NASA FIRMS'],
+    link: 'https://thermalwatch.vercel.app',
+    linkLabel: 'Open Console'
+  },
+  {
+    unit: 'MODULE 02',
+    title: 'B.Tech Freshers 2026 — Ticketing Platform',
+    status: 'LIVE',
+    description:
+      'End-to-end ticketing for Woxsen’s freshers night: registration, Razorpay payments, emailed QR passes and a gate scanner. Capacity locks make overselling impossible, a single conditional UPDATE guarantees one entry per QR even across simultaneous gates, and the scanner works offline — queuing admissions and replaying them when signal returns.',
+    tags: ['Next.js 15', 'Neon Postgres', 'Razorpay', 'QR / Offline'],
+    link: 'https://btechfreshers-woxsen.vercel.app',
+    linkLabel: 'View Live Site'
+  },
+  {
+    unit: 'MODULE 03',
+    title: 'SoT Orientation — Woxsen University',
+    status: 'LIVE',
+    description:
+      'The official guide for the School of Technology’s three-day orientation: full day-by-day timetables, guest lineup, sports team contacts, a Know-Your-Campus handbook, wayfinding and FAQ. A password-gated admin dashboard edits every section live in seconds — no redeploys — with hide/show toggles and a same-day notice strip.',
+    tags: ['Next.js 15', 'Neon Postgres', 'Admin CMS', 'Mobile-first'],
+    link: 'https://sotorientationatwoxsen.vercel.app',
+    linkLabel: 'View Live Site'
+  },
+  {
+    unit: 'MODULE 04',
+    title: 'Freshers Got Talent — Registration & Live Voting',
+    status: 'LIVE',
+    description:
+      'Landing page, performer registration and organiser dashboard for FGT, the closing act of B.Tech orientation. A “Gold Leaf Gala” design with a split-flap call board, performer passes, live audience voting and scoreboard, and a Google Sheets mirror — run in production on show night.',
+    tags: ['Next.js 15', 'Neon Postgres', 'Google Sheets API', 'Live Voting'],
+    link: 'https://fgt-woxsen.vercel.app',
+    linkLabel: 'View Live Site'
+  },
+  {
+    unit: 'MODULE 05',
     title: 'ClassHub — SaaS Educational Platform',
     status: 'LIVE',
     description:
@@ -35,7 +75,7 @@ export const PROJECTS = [
     linkLabel: 'View Live Project'
   },
   {
-    unit: 'MODULE 02',
+    unit: 'MODULE 06',
     title: 'Password Generator & Chrome Extension',
     status: 'SHIPPED',
     description:
@@ -45,7 +85,7 @@ export const PROJECTS = [
     linkLabel: 'View Extension'
   },
   {
-    unit: 'MODULE 03',
+    unit: 'MODULE 07',
     title: 'FraudLens — Digital Wallet Fraud Study',
     status: 'RESEARCH',
     description:
@@ -55,7 +95,7 @@ export const PROJECTS = [
     linkLabel: 'View LinkedIn Post'
   },
   {
-    unit: 'MODULE 04',
+    unit: 'MODULE 08',
     title: 'Flutter + AppSheet Application',
     status: 'BUILT',
     description:
@@ -91,9 +131,9 @@ export const EXPERIENCE = [
 
 export const SKILLS_JSON = `{
   "languages":    ["JavaScript", "TypeScript", "Python", "SQL", "Dart"],
-  "frontend":     ["React.js", "HTML5/CSS3", "Tailwind CSS"],
-  "backend":      ["Node.js", "Supabase", "PostgreSQL RPCs"],
-  "architecture": ["WebSockets", "Row Level Security", "REST APIs"],
+  "frontend":     ["React.js", "Next.js", "HTML5/CSS3", "Tailwind CSS"],
+  "backend":      ["Node.js", "Supabase", "Neon Postgres", "PostgreSQL RPCs"],
+  "architecture": ["WebSockets", "Row Level Security", "REST APIs", "Payments"],
   "domains":      ["Full-Stack Dev", "Cybersecurity", "Blockchain"],
   "tools":        ["Git/GitHub", "Vercel", "Figma"]
 }`;
