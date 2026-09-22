@@ -29,7 +29,7 @@ export const PROJECTS = [
     title: 'Thermal Watch — Industrial Fire Detection Console',
     status: 'LIVE',
     description:
-      'Operations console for Smart India Hackathon 2026 problem SIH26162 (NTRO): AI-based detection and classification of industrial fires and persistent thermal sources from NASA FIRMS, OSM and satellite data. Severity-ranked triage queue, FRP heat fields, novelty radar, 24h risk grid and event replay — with satellite observations and model inferences strictly separated. Dedicated touch shell on mobile.',
+      'Smart India Hackathon 2026 console (SIH26162, NTRO) that detects and triages industrial fires from NASA FIRMS and satellite data — severity queue, heat fields and event replay.',
     tags: ['React + TypeScript', 'MapLibre GL', 'Geospatial', 'NASA FIRMS'],
     link: 'https://thermalwatch.vercel.app',
     linkLabel: 'Open Console'
@@ -39,7 +39,7 @@ export const PROJECTS = [
     title: 'B.Tech Freshers 2026 — Ticketing Platform',
     status: 'LIVE',
     description:
-      'End-to-end ticketing for Woxsen’s freshers night: registration, Razorpay payments, emailed QR passes and a gate scanner. Capacity locks make overselling impossible, a single conditional UPDATE guarantees one entry per QR even across simultaneous gates, and the scanner works offline — queuing admissions and replaying them when signal returns.',
+      "Ticketing for Woxsen's freshers night: Razorpay payments, emailed QR passes and an offline-capable gate scanner that admits each QR exactly once.",
     tags: ['Next.js 15', 'Neon Postgres', 'Razorpay', 'QR / Offline'],
     link: 'https://btechfreshers-woxsen.vercel.app',
     linkLabel: 'View Live Site'
@@ -49,7 +49,7 @@ export const PROJECTS = [
     title: 'SoT Orientation — Woxsen University',
     status: 'LIVE',
     description:
-      'The official guide for the School of Technology’s three-day orientation: full day-by-day timetables, guest lineup, sports team contacts, a Know-Your-Campus handbook, wayfinding and FAQ. A password-gated admin dashboard edits every section live in seconds — no redeploys — with hide/show toggles and a same-day notice strip.',
+      "Official guide to SoT's three-day orientation — timetables, campus handbook, wayfinding and FAQ — with an admin dashboard that edits the site live.",
     tags: ['Next.js 15', 'Neon Postgres', 'Admin CMS', 'Mobile-first'],
     link: 'https://sotorientationatwoxsen.vercel.app',
     linkLabel: 'View Live Site'
@@ -59,7 +59,7 @@ export const PROJECTS = [
     title: 'Freshers Got Talent — Registration & Live Voting',
     status: 'LIVE',
     description:
-      'Landing page, performer registration and organiser dashboard for FGT, the closing act of B.Tech orientation. A “Gold Leaf Gala” design with a split-flap call board, performer passes, live audience voting and scoreboard, and a Google Sheets mirror — run in production on show night.',
+      'Registration, performer passes and live audience voting for Freshers Got Talent, with an organiser scoreboard. Ran live on show night.',
     tags: ['Next.js 15', 'Neon Postgres', 'Google Sheets API', 'Live Voting'],
     link: 'https://fgt-woxsen.vercel.app',
     linkLabel: 'View Live Site'
@@ -69,7 +69,7 @@ export const PROJECTS = [
     title: 'ClassHub — SaaS Educational Platform',
     status: 'LIVE',
     description:
-      'Evolved from a hackathon prototype into a fully functional, deployment-ready SaaS platform. Architected with a secure relational database, Role-Based Access Control (RBAC), and real-time synchronization for university-scale deployment.',
+      'A hackathon prototype grown into a deployment-ready SaaS platform with role-based access control and real-time sync.',
     tags: ['React + TypeScript', 'Supabase', 'RBAC Security', 'WebSockets'],
     link: 'https://class-hub-beta.vercel.app/',
     linkLabel: 'View Live Project'
@@ -79,7 +79,7 @@ export const PROJECTS = [
     title: 'Password Generator & Chrome Extension',
     status: 'SHIPPED',
     description:
-      'A secure password generator built with Python and extended into a published Chrome extension. Includes customizable generation options, strength validation, and user-focused UI design.',
+      'A secure password generator in Python, extended into a published Chrome extension with custom options and strength validation.',
     tags: ['Python', 'JavaScript', 'Chrome Extension API', 'HTML/CSS'],
     link: 'https://chromewebstore.google.com/detail/maegmkhebhpiholepepddohpfgjfkahc',
     linkLabel: 'View Extension'
@@ -89,7 +89,7 @@ export const PROJECTS = [
     title: 'FraudLens — Digital Wallet Fraud Study',
     status: 'RESEARCH',
     description:
-      'Co-authored "An Empirical Study of Digital Wallet Fraud Patterns and User Vulnerabilities in India" — analyzing UPI fraud, phishing, smishing and social engineering using primary surveys, NCRB & I4C datasets, and ML/NLP-based fraud detection, backed by field visits to cybersecurity firms.',
+      'Co-authored study of digital wallet fraud in India — UPI scams, phishing and social engineering — using surveys, NCRB data and ML/NLP.',
     tags: ['Cybersecurity Research', 'UPI / FinTech', 'Machine Learning', 'NLP'],
     link: 'https://www.linkedin.com/posts/joe-daniel-527b0b36a_cybersecurity-fintech-digitalfraud-activity-7460901796128010240-xBL9',
     linkLabel: 'View LinkedIn Post'
@@ -99,7 +99,7 @@ export const PROJECTS = [
     title: 'Flutter + AppSheet Application',
     status: 'BUILT',
     description:
-      'Developed a mobile application integrating Flutter with AppSheet to streamline structured data management and user interaction workflows.',
+      'A mobile app integrating Flutter with AppSheet to streamline structured data management and user workflows.',
     tags: ['Flutter', 'Dart', 'AppSheet', 'Mobile Dev'],
     link: null,
     linkLabel: null

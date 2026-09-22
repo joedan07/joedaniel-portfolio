@@ -18,8 +18,8 @@ const Projects = () => {
             edgeSensitivity={18}
             glowColor="36 95 68"
             backgroundColor="#10141c"
-            borderRadius={18}
-            glowRadius={34}
+            borderRadius={14}
+            glowRadius={24}
             glowIntensity={1}
             coneSpread={28}
             colors={['#ffb454', '#5fd7ff', '#ff6b9d']}
