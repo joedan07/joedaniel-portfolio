@@ -806,3 +806,22 @@
     padding: 36px 24px 32px;
   }
 }
+
+/* "Currently in progress" star on a project plate */
+.project-card__star {
+  margin-left: 6px;
+  color: #ffb454;
+  font-size: 0.72rem;
+  line-height: 1;
+  text-shadow: 0 0 6px rgba(255, 180, 84, 0.75);
+  animation: star-pulse 2.6s ease-in-out infinite;
+}
+
+@keyframes star-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card__star { animation: none; }
+}

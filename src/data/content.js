@@ -26,6 +26,49 @@ export const LINKS = {
 export const PROJECTS = [
   {
     unit: 'MODULE 01',
+    title: 'Innovex 2026 — National Hackathon Platform',
+    status: 'LIVE',
+    active: true,
+    description:
+      'Registration-to-check-in platform for a 24-hour national hackathon (1 lakh prize pool): team console, UPI reconciliation, PDF badges and an admin control room with a scanner.',
+    tags: ['Next.js 15', 'Neon Postgres', 'QR Badges', 'Admin Console'],
+    link: 'https://innovexbysotatwoxsen.vercel.app',
+    linkLabel: 'View Live Site'
+  },
+  {
+    unit: 'MODULE 02',
+    title: 'Woxsen Sports Academy — Official Site',
+    status: 'LIVE',
+    active: true,
+    description:
+      'Site for Woxsen Sports Academy with Apex, a Claude-powered assistant, and a dashboard that drafts fixtures and news updates from source feeds.',
+    tags: ['Next.js', 'Claude API', 'GSAP + Lenis', 'Tailwind v4'],
+    link: 'https://wsa-woxsen.vercel.app',
+    linkLabel: 'View Live Site'
+  },
+  {
+    unit: 'MODULE 03',
+    title: 'SmartQ Watcher — Ordering Window Monitor',
+    status: 'SHIPPED',
+    active: true,
+    description:
+      'Watches a campus food app and alerts the moment it opens or a dish returns — polling its API, falling back to driving the Android UI over ADB with OCR.',
+    tags: ['Python', 'ADB / uiautomator', 'OCR', 'Automation'],
+    link: 'https://github.com/joedan07/smartq-watcher',
+    linkLabel: 'View Source'
+  },
+  {
+    unit: 'MODULE 04',
+    title: 'WFL Display — Stadium Scoreboard',
+    status: 'LIVE',
+    description:
+      'LED wall scoreboard and pitch-side operator panel for the Woxsen Football League — live score, cards, clock and named goal celebrations driven from a phone.',
+    tags: ['Next.js', 'libSQL / Turso', 'Framer Motion', 'Live Ops'],
+    link: 'https://wfl-display.vercel.app',
+    linkLabel: 'Open Scoreboard'
+  },
+  {
+    unit: 'MODULE 05',
     title: 'Thermal Watch — Industrial Fire Detection Console',
     status: 'LIVE',
     description:
@@ -35,7 +78,7 @@ export const PROJECTS = [
     linkLabel: 'Open Console'
   },
   {
-    unit: 'MODULE 02',
+    unit: 'MODULE 06',
     title: 'B.Tech Freshers 2026 — Ticketing Platform',
     status: 'LIVE',
     description:
@@ -45,7 +88,7 @@ export const PROJECTS = [
     linkLabel: 'View Live Site'
   },
   {
-    unit: 'MODULE 03',
+    unit: 'MODULE 07',
     title: 'SoT Orientation — Woxsen University',
     status: 'LIVE',
     description:
@@ -55,7 +98,7 @@ export const PROJECTS = [
     linkLabel: 'View Live Site'
   },
   {
-    unit: 'MODULE 04',
+    unit: 'MODULE 08',
     title: 'Freshers Got Talent — Registration & Live Voting',
     status: 'LIVE',
     description:
@@ -65,7 +108,7 @@ export const PROJECTS = [
     linkLabel: 'View Live Site'
   },
   {
-    unit: 'MODULE 05',
+    unit: 'MODULE 09',
     title: 'ClassHub — SaaS Educational Platform',
     status: 'LIVE',
     description:
@@ -75,7 +118,7 @@ export const PROJECTS = [
     linkLabel: 'View Live Project'
   },
   {
-    unit: 'MODULE 06',
+    unit: 'MODULE 10',
     title: 'Password Generator & Chrome Extension',
     status: 'SHIPPED',
     description:
@@ -85,7 +128,7 @@ export const PROJECTS = [
     linkLabel: 'View Extension'
   },
   {
-    unit: 'MODULE 07',
+    unit: 'MODULE 11',
     title: 'FraudLens — Digital Wallet Fraud Study',
     status: 'RESEARCH',
     description:
@@ -93,37 +136,32 @@ export const PROJECTS = [
     tags: ['Cybersecurity Research', 'UPI / FinTech', 'Machine Learning', 'NLP'],
     link: 'https://www.linkedin.com/posts/joe-daniel-527b0b36a_cybersecurity-fintech-digitalfraud-activity-7460901796128010240-xBL9',
     linkLabel: 'View LinkedIn Post'
-  },
-  {
-    unit: 'MODULE 08',
-    title: 'Flutter + AppSheet Application',
-    status: 'BUILT',
-    description:
-      'A mobile app integrating Flutter with AppSheet to streamline structured data management and user workflows.',
-    tags: ['Flutter', 'Dart', 'AppSheet', 'Mobile Dev'],
-    link: null,
-    linkLabel: null
   }
 ];
 
 export const EXPERIENCE = [
   {
     unit: 'U-01',
+    title: 'Software Engineer (Tech Team) — Werkenn',
+    body: 'Building user-facing flows for an ed-tech platform: sign-up and login, onboarding, the planner and Learn tab. Designed and shipped the school class-code join flow end to end — roster model, rate limiting, parent-OTP verification and bilingual screens — reviewed and merged through the team\u2019s PR process.'
+  },
+  {
+    unit: 'U-02',
     title: 'Production Executive — Digital Office (FLUX)',
     body: 'Selected as Production Executive, collaborating with some of the most creative and talented individuals on campus. Deep exposure to high-level team management while executing large-scale digital productions.'
   },
   {
-    unit: 'U-02',
+    unit: 'U-03',
     title: 'Tech Lead — School Student Council',
     body: 'Led technical initiatives and managed digital infrastructure. Successfully livestreamed an inter-school event for the first time and ensured smooth technical coordination.'
   },
   {
-    unit: 'U-03',
+    unit: 'U-04',
     title: 'Digital Media & Instagram Management',
     body: "Managed the School Student Council's Instagram page, improving digital communication and engagement through structured content and consistent updates."
   },
   {
-    unit: 'U-04',
+    unit: 'U-05',
     title: 'TEDx Event Videography Collaboration',
     body: 'Collaborated with peers on videography production for a TEDx event, contributing to technical execution and media coordination.'
   }
@@ -132,8 +170,9 @@ export const EXPERIENCE = [
 export const SKILLS_JSON = `{
   "languages":    ["JavaScript", "TypeScript", "Python", "SQL", "Dart"],
   "frontend":     ["React.js", "Next.js", "HTML5/CSS3", "Tailwind CSS"],
-  "backend":      ["Node.js", "Supabase", "Neon Postgres", "PostgreSQL RPCs"],
+  "backend":      ["Node.js", "Neon Postgres", "Drizzle ORM", "Supabase"],
+  "motion":       ["GSAP", "Motion", "Lenis", "three.js / R3F"],
   "architecture": ["WebSockets", "Row Level Security", "REST APIs", "Payments"],
-  "domains":      ["Full-Stack Dev", "Cybersecurity", "Blockchain"],
+  "domains":      ["Full-Stack Dev", "Cybersecurity", "Blockchain", "AI / LLM APIs"],
   "tools":        ["Git/GitHub", "Vercel", "Figma"]
 }`;

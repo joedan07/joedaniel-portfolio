@@ -26,7 +26,14 @@ const Projects = () => {
           >
             <article className="project-card cursor-target">
               <header className="project-card__head">
-                <span className="plate">{project.unit}</span>
+                <span className="plate">
+                  {project.unit}
+                  {project.active && (
+                    <span className="project-card__star" title="Currently in progress" aria-label="Currently in progress">
+                      ★
+                    </span>
+                  )}
+                </span>
                 <span className="project-card__status">
                   <span
                     className={`led ${project.status === 'LIVE' ? 'led--green led--blink' : 'led--amber'}`}
